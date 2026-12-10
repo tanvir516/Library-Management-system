@@ -1,7 +1,6 @@
-FastAPI
+fastapi
 uvicorn
-Pydantic
-mysql
+pydantic
 pymysql
 sqlalchemy
 psycopg2-binary
